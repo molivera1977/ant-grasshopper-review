@@ -15,7 +15,7 @@ const REVIEW_OPEN   = false;   // CLOSED until Marcos says open (built 12/7). fa
    teacher pin"). On these dates (New York time) the review is closed to students; the Teacher PIN
    opens it on THIS computer for the rest of the day. Keep the same list in the front door
    (class-portal/the-ant-and-the-grasshopper/index.html). */
-const TEST_DAYS     = ['2026-12-10', '2026-12-11'];   // Marcos 12/7: "Test day will be either Thursday or Friday" — both closed, like Animal Adaptations (test + makeups); keep the same as class-portal/the-ant-and-the-grasshopper/index.html
+const TEST_DAYS     = [];   // none yet — Marcos 12/11: "We have not started either the review or test" (Thu 12/10 + Fri 12/11 taken off); keep the same as class-portal/the-ant-and-the-grasshopper/index.html
 const UNLOCK_KEY    = 'ag_review_unlock_v1';   // = today's date once the Teacher PIN opened it here
 function todayNY() { return new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' }); }
 function isTestDayLocked() {
