@@ -10,7 +10,7 @@
 ═══════════════════════════════════════════════════════ */
 
 /* ── CONFIG ─────────────────────────────────────────── */
-const REVIEW_OPEN   = false;   // CLOSED until Marcos says open (built 12/7). false = students locked out; only Teacher Access works.
+const REVIEW_OPEN   = true;    // OPEN 12/20 for Mon 12/21 (Marcos: "I want all sections for A&G open for tomorrow"). false = students locked out; only Teacher Access works.
 /* TEST DAY (Marcos 10/23: "On test day, [the review] page should be locked unless unlocked by
    teacher pin"). On these dates (New York time) the review is closed to students; the Teacher PIN
    opens it on THIS computer for the rest of the day. Keep the same list in the front door
